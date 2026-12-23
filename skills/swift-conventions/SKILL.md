@@ -36,8 +36,8 @@ before relying on one that matters, check it against the installed SDK
   diagnostics; never silence them with `@unchecked Sendable` or
   `nonisolated(unsafe)` without a comment naming the invariant that makes it
   safe.
-- No copyright or license header in `.swift` files, unlike the other stacks'
-  conventions. Leave existing headers as they are.
+- No copyright or license header in `.swift` files. Leave existing
+  headers as they are.
 - Doc comments on all `public` and `package` declarations.
 - Functions ~30 lines max; early returns and `guard` over nested `if`.
 - One responsibility per file; filenames describe the responsibility.

@@ -58,7 +58,7 @@ Skills for Go projects using GoConvey testing:
 
 | Skill | Purpose |
 |---|---|
-| **go-conventions** | Shared conventions for Go projects. Copyright boilerplate, code quality, GoConvey and fuzz testing, architecture, and commands. Referenced by go-implementor, go-reviewer, and workflow skills. |
+| **go-conventions** | Shared conventions for Go projects. Code quality, GoConvey and fuzz testing, architecture, and commands. Referenced by go-implementor, go-reviewer, and workflow skills. |
 | **go-implementor** | Go TDD implementation workflow. References shared implementation and testing principles, go-conventions, and agent-conduct. |
 | **go-reviewer** | Review Go implementations against spec acceptance tests and shared implementation principles. Escalates to go-test-strength when a spec clause names an implementation that must fail. |
 | **go-test-strength** | Prove a Go suite catches defects by injecting faults one at a time and requiring it to fail. Reached from go-reviewer on trigger, or invoked directly to audit a suite or compare two implementations of one spec. |

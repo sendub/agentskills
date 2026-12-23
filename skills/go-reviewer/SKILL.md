@@ -65,7 +65,7 @@ types, format strings, status values, field names.
 ### 6. Verify code quality
 
 Apply all rules from implementation-principles and go-conventions (modern Go,
-style, testing patterns, copyright boilerplate, import grouping).
+style, testing patterns, import grouping).
 
 Match the changed code against **code-smells**. Report each hit as a
 judgement call with the hunk quoted, unless a convention or an

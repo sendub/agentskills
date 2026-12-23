@@ -46,8 +46,7 @@ types, CLI commands, output formats, field names.
 ### 5. Verify code quality
 
 Apply all rules from implementation-principles and python-conventions (typing,
-style, Python 3.14 specifics, Pydantic v2, testing patterns, copyright
-boilerplate).
+style, Python 3.14 specifics, Pydantic v2, testing patterns).
 
 Match the changed code against **code-smells**. Report each hit as a
 judgement call with the hunk quoted, unless a convention or an
